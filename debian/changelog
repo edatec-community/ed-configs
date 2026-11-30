@@ -1,3 +1,10 @@
+ed-bsp-config (1.0.4) unstable; urgency=medium
+
+  * Add optional SLB9670 TPM configuration and enable it for IPC3400
+    ordering codes with a T suffix.
+
+ -- zjzhao <zjzhao@edatec.cn>  Mon, 30 Nov 2026 16:05:50 +0800
+
 ed-bsp-config (1.0.3) unstable; urgency=medium
 
   * Fix bug #2339: restore desktop recording volume control on IPC3020,

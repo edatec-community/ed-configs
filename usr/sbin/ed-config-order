@@ -13,7 +13,7 @@ import sys
 INFORMATION_FIELDS = frozenset("""
     audio case codesys color combined_memory_token cooling ddr ddr_emmc ddr_ssd
     emmc focal hailo_or_ssd heatsink pi4_ddr poe polarizer power_connector region
-    rs232_count rs485_count sd serial ssd storage suffix tpm
+    rs232_count rs485_count sd serial ssd storage suffix
 """.split())
 IDENTITY_FIELDS = {"model", "model_suffix", "screen"}
 LTE_4G = {"4", "4CN", "4CNG", "4US", "4EU", "4AU", "4EF", "4EM"}
@@ -96,6 +96,8 @@ def resolve(order_code, fields):
         elif key == "wifi" and value in {"0", "1"}:
             if value == "1" and "-w" not in flags:
                 flags.append("-w")
+        elif key == "tpm" and value == "T":
+            flags.append("-t")
         elif key == "camera" and value == "C":
             flags.append("-c")
         elif key == "supercap" and value == "S":
