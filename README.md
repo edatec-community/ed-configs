@@ -55,6 +55,7 @@ sudo ed-config apply -m ipc2130
 ```text
 -w, --wifi                 启用 Wi-Fi
 -c, --camera               启用摄像头
+-t, --tpm                  启用 SLB9670 TPM
 -d, --ddr                  声明 IPC2210/IPC2220 安装 DDR，并处理检测到的 SATA USB 存储设备
 -l, --lte 4g|5g            声明设备安装的 LTE 硬件类型
 -L, --lora 470|868|915     选择 GWL2010/GWL2110 的 LoRa 频段

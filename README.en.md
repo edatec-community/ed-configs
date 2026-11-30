@@ -40,6 +40,7 @@ sudo ed-config apply -m IPC2130 -i -y
 | --- | --- |
 | `-w, --wifi` | Enable Wi-Fi and select `dtparam=ant2` |
 | `-c, --camera` | Enable the camera |
+| `-t, --tpm` | Enable the SLB9670 TPM |
 | `-d, --ddr` | Declare DDR on IPC2210/IPC2220 and configure a storage quirk for detected SATA USB hardware |
 | `-l, --lte 4g\|5g` | Declare the installed LTE hardware |
 | `-L, --lora 470\|868\|915` | Select the SX1302 frequency band for GWL2010/GWL2110 |

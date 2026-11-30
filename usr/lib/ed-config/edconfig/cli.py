@@ -24,6 +24,8 @@ def _options(args: argparse.Namespace) -> list[str]:
         values.append("wifi")
     if args.camera:
         values.append("camera")
+    if args.tpm:
+        values.append("tpm")
     if args.lte:
         values.append(f"lte.{args.lte}")
     if args.lora:
@@ -39,6 +41,7 @@ def _option_label(options: list[str]) -> str:
     labels = {
         "wifi": "Wi-Fi",
         "camera": "Camera",
+        "tpm": "TPM",
         "lte.4g": "4G LTE",
         "lte.5g": "5G LTE",
         "lora.470": "LoRa 470 MHz",
@@ -68,6 +71,7 @@ def parser() -> argparse.ArgumentParser:
     apply.add_argument("-m", "--model", required=True, help="product model, for example IPC2130")
     apply.add_argument("-w", "--wifi", action="store_true", help="enable Wi-Fi configuration")
     apply.add_argument("-c", "--camera", action="store_true", help="enable camera configuration")
+    apply.add_argument("-t", "--tpm", action="store_true", help="enable TPM configuration")
     apply.add_argument(
         "-d",
         "--ddr",

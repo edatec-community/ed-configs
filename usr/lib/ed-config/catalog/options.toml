@@ -16,6 +16,10 @@ pi4_config_lines = ["dtoverlay=imx219"]
 cm5_config_lines = ["dtoverlay=imx219,cam0"]
 pi5_config_lines = ["dtoverlay=imx219,cam0"]
 
+[options.tpm]
+config_only = true
+config_lines = ["dtparam=spi0=on", "dtoverlay=tpm-slb9670"]
+
 [options.supercapacitor]
 code_bit = 6
 
