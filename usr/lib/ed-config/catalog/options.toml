@@ -49,3 +49,8 @@ models = ["GWL2010", "GWL2110"]
 config_only = true
 exclusive_group = "lora"
 models = ["GWL2010", "GWL2110"]
+
+[options.hailo]
+config_only = true
+models = ["IPC3400"]
+config_lines = ["dtparam=pciex1_gen=3"]

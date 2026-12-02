@@ -1,3 +1,13 @@
+ed-bsp-config (1.0.5) unstable; urgency=medium
+
+  * Add optional Hailo configuration for IPC3400 via -h or --hailo.
+    Set PCIe Gen 3 and select the dkms and hailo-all packages, with an
+    installation notice about internet connectivity and installation time.
+  * Select Hailo automatically for IPC3400 ordering codes with the A
+    expansion marker.
+
+ -- zjzhao <zjzhao@edatec.cn>  Wed, 02 Dec 2026 18:35:10 +0800
+
 ed-bsp-config (1.0.4) unstable; urgency=medium
 
   * Add optional SLB9670 TPM configuration and enable it for IPC3400

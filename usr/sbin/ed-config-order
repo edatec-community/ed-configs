@@ -91,7 +91,9 @@ def resolve(order_code, fields):
     for key, value in sorted(fields.items()):
         if key in IDENTITY_FIELDS:
             continue
-        if key in INFORMATION_FIELDS:
+        if key == "hailo_or_ssd" and model == "IPC3400" and value == "A":
+            flags.append("-h")
+        elif key in INFORMATION_FIELDS:
             information.append(f"{key}={value}")
         elif key == "wifi" and value in {"0", "1"}:
             if value == "1" and "-w" not in flags:

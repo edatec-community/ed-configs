@@ -13,6 +13,8 @@ From a source checkout, run `./ed-config-order`. It initializes the pinned Git s
 - `ED-HMI2002-116CA-…` maps to `HMI2002_116C`. The default `-i` selects `ed-ddcci-mib-tool`.
 - HMI3320 and HMI3321 156C codes map to their respective concrete models.
 
+On IPC3400, an `A` in the Hailo/SSD field selects `-h`. SSD values `1`, `2`, and `3` are displayed for reference.
+
 The supported options above determine the device configuration. The following ordering fields are displayed for reference.
 
 | Purpose | Field names |

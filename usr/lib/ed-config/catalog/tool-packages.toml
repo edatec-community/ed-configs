@@ -92,3 +92,9 @@ options = ["lora.868"]
 
 [packages.ed-gw1302-915]
 options = ["lora.915"]
+
+[packages.dkms]
+options = ["hailo"]
+
+[packages.hailo-all]
+options = ["hailo"]

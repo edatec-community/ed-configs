@@ -6,14 +6,14 @@
 
 ## Installation
 
-Download the DEB from [GitHub Releases](https://github.com/edatec-community/ed-configs/releases). To install version 1.0.4:
+Download the DEB from [GitHub Releases](https://github.com/edatec-community/ed-configs/releases). To install version 1.0.5:
 
 ```bash
-curl -fLO https://github.com/edatec-community/ed-configs/releases/download/v1.0.4/ed-bsp-config_1.0.4_all.deb
-sudo apt install ./ed-bsp-config_1.0.4_all.deb
+curl -fLO https://github.com/edatec-community/ed-configs/releases/download/v1.0.5/ed-bsp-config_1.0.5_all.deb
+sudo apt install ./ed-bsp-config_1.0.5_all.deb
 ```
 
-If the device cannot reach GitHub, download the package on another computer and copy it to the device. You can also use `sudo dpkg -i ./ed-bsp-config_1.0.4_all.deb` when the required dependencies are already available. The package requires Python 3.11 or later on Debian.
+If the device cannot reach GitHub, download the package on another computer and copy it to the device. You can also use `sudo dpkg -i ./ed-bsp-config_1.0.5_all.deb` when the required dependencies are already available. The package requires Python 3.11 or later on Debian.
 
 ## Supported models
 
@@ -40,6 +40,7 @@ sudo ed-config apply -m IPC2130 -i -y
 | --- | --- |
 | `-w, --wifi` | Enable Wi-Fi and select `dtparam=ant2` |
 | `-c, --camera` | Enable the camera |
+| `-h, --hailo` | Configure the IPC3400 Hailo module and install dkms and hailo-all |
 | `-t, --tpm` | Enable the SLB9670 TPM |
 | `-d, --ddr` | Declare DDR on IPC2210/IPC2220 and configure a storage quirk for detected SATA USB hardware |
 | `-l, --lte 4g\|5g` | Declare the installed LTE hardware |

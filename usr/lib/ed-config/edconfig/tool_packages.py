@@ -293,6 +293,16 @@ def _confirm_install(assume_yes: bool) -> None:
         )
 
 
+def _print_hailo_install_notice(requested: list[str], missing: list[str]) -> None:
+    if "hailo-all" in requested and {"dkms", "hailo-all"}.intersection(missing):
+        print(
+            "Please ensure you have a stable internet connection before installing "
+            "the Hailo packages. Installation may take a while.",
+            file=sys.stderr,
+            flush=True,
+        )
+
+
 def install_tool_packages(packages: list[str], *, assume_yes: bool = False) -> list[str]:
     requested = _validated_packages(packages)
     if not requested:
@@ -319,6 +329,7 @@ def install_tool_packages(packages: list[str], *, assume_yes: bool = False) -> l
         )
         print(file=sys.stderr, flush=True)
         return []
+    _print_hailo_install_notice(requested, missing)
     print("Packages to install: " + ", ".join(missing), file=sys.stderr, flush=True)
     print(file=sys.stderr, flush=True)
     print("Checking configured APT sources...", file=sys.stderr, flush=True)
@@ -465,6 +476,7 @@ def install_tool_packages_from_directory(
         )
         print(file=sys.stderr, flush=True)
         return []
+    _print_hailo_install_notice(requested, missing)
 
     architecture = _custom_source_architecture()
     directory_url = _package_directory_url(base_url, architecture)
