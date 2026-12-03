@@ -92,7 +92,7 @@ def resolve(order_code, fields):
         if key in IDENTITY_FIELDS:
             continue
         if key == "hailo_or_ssd" and model == "IPC3400" and value == "A":
-            flags.append("-h")
+            flags.append("-H")
         elif key in INFORMATION_FIELDS:
             information.append(f"{key}={value}")
         elif key == "wifi" and value in {"0", "1"}:

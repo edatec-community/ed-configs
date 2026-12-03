@@ -70,9 +70,8 @@ def parser() -> argparse.ArgumentParser:
     listing = sub.add_parser("list", help="list all supported product models")
     listing.add_argument("-j", "--json", action="store_true", help="print machine-readable JSON")
 
-    apply = sub.add_parser("apply", add_help=False, help="apply configuration for a product model")
-    apply.add_argument("--help", action="help", help="show this help message and exit")
-    apply.add_argument("-h", "--hailo", action="store_true", help="configure the Hailo module on IPC3400")
+    apply = sub.add_parser("apply", help="apply configuration for a product model")
+    apply.add_argument("-H", "--hailo", action="store_true", help="configure the Hailo module on IPC3400")
     apply.add_argument("-m", "--model", required=True, help="product model, for example IPC2130")
     apply.add_argument("-w", "--wifi", action="store_true", help="enable Wi-Fi configuration")
     apply.add_argument("-c", "--camera", action="store_true", help="enable camera configuration")
