@@ -7,6 +7,8 @@ ed-bsp-config (1.0.5) unstable; urgency=medium
     expansion marker.
   * Restore -h as short help for apply and use -H for Hailo in the
     ordering-code entry point.
+  * Install tpm2-tools when SLB9670 TPM support is selected with -t or
+    --tpm, including IPC3400 ordering codes with a T suffix.
 
  -- zjzhao <zjzhao@edatec.cn>  Wed, 02 Dec 2026 18:35:10 +0800
 

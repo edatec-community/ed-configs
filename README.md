@@ -56,7 +56,7 @@ sudo ed-config apply -m ipc2130
 -w, --wifi                 启用 Wi-Fi
 -c, --camera               启用摄像头
 -H, --hailo                配置 IPC3400 的 Hailo 模块并安装 dkms 和 hailo-all
--t, --tpm                  启用 SLB9670 TPM
+-t, --tpm                  启用 SLB9670 TPM 并安装 tpm2-tools
 -d, --ddr                  声明 IPC2210/IPC2220 安装 DDR，并处理检测到的 SATA USB 存储设备
 -l, --lte 4g|5g            声明设备安装的 LTE 硬件类型
 -L, --lora 470|868|915     选择 GWL2010/GWL2110 的 LoRa 频段

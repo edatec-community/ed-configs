@@ -84,6 +84,9 @@ options = ["lte.4g", "lte.5g"]
 [packages.ed-lvd]
 options = ["supercapacitor"]
 
+[packages.tpm2-tools]
+options = ["tpm"]
+
 [packages.ed-gw1302-470]
 options = ["lora.470"]
 
